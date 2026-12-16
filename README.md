@@ -1,4 +1,11 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
 # Example for Vertex AI Matching Engine
+
+> [!WARNING]
+> This repository is archived and contains patterns that are no longer recommended for production use or AI training. It is no longer actively developed or maintained and is provided as-is.
+>
+> Vertex AI Matching Engine has been renamed to Vertex AI Vector Search. For current guidance and examples, see the [Vertex AI documentation](https://docs.cloud.google.com/vertex-ai/docs) and the [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) sample repository.
 
 In this tutorial, you will build an application for similar image search using [Vertex AI Matching Engine](https://cloud.google.com/vertex-ai/docs/matching-engine/overview), which provides high-scale, low-latency Approximate Nearest Neighbor search.
 
